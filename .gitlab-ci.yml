@@ -3,4 +3,4 @@ include:
     inputs:
       project-dir: "."
       review-enabled: "true"
-      image: "mcr.microsoft.com/playwright:latest"
+      image: "mcr.microsoft.com/playwright:v1.56.1-jammy"
