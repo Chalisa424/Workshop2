@@ -3,3 +3,4 @@ include:
     inputs:
       project-dir: "."
       review-enabled: "true"
+      PLAYWRIGHT_IMAGE: "mcr.microsoft.com/playwright:latest"
