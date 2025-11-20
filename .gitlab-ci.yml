@@ -1,6 +1,14 @@
-include:
-  - component: $CI_SERVER_FQDN/to-be-continuous/playwright/gitlab-ci-playwright@1.8.0
-    inputs:
-      project-dir: "."
-      review-enabled: "true"
-      image: "mcr.microsoft.com/playwright:v1.56.1-jammy"
+stages:
+  - test
+
+tests:
+  stage: test
+  image: mcr.microsoft.com/playwright:v1.56.1-jammy
+  script:
+    - npm ci
+    - npx playwright test
+  artifacts:
+    paths:
+      - playwright-report/
+    expire_in: 7 days
+    when: always
