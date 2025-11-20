@@ -3,4 +3,3 @@ include:
     inputs:
       project-dir: "e2e"
       review-enabled: "true"
-      test-command: "npx playwright test"
