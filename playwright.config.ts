@@ -31,6 +31,8 @@ export default defineConfig({
   reporter: [["junit"], ["html"]],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
+    headless: process.env.CI ? true : false,
+
     actionTimeout: 5000,
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
